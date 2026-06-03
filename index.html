@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Конструктор резюме</title>
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/CVBuilder/assets/index-DAcX9Hnt.js"></script>
+  <link rel="stylesheet" crossorigin href="/CVBuilder/assets/index-B2e1bf8G.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-block">
+        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCiAgICA8ZGVmcz4NCiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJsb2dvR3JhZGllbnQiIHgxPSI2IiB5MT0iNiIgeDI9IjU4IiB5Mj0iNTgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4NCiAgICAgICAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiM3REQzRkMiLz4NCiAgICAgICAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0JBRTZGRCIvPg0KICAgICAgICA8L2xpbmVhckdyYWRpZW50Pg0KICAgIDwvZGVmcz4NCg0KICAgIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE4IiBmaWxsPSJ1cmwoI2xvZ29HcmFkaWVudCkiLz4NCg0KICAgIDx0ZXh0DQogICAgICAgIHg9IjMyIg0KICAgICAgICB5PSIzOSINCiAgICAgICAgdGV4dC1hbmNob3I9Im1pZGRsZSINCiAgICAgICAgZm9udC1mYW1pbHk9IlBvcHBpbnMsIEFyaWFsLCBzYW5zLXNlcmlmIg0KICAgICAgICBmb250LXNpemU9IjI0Ig0KICAgICAgICBmb250LXdlaWdodD0iODAwIg0KICAgICAgICBmaWxsPSJ3aGl0ZSINCiAgICA+DQogICAgICAgIENWDQogICAgPC90ZXh0Pg0KPC9zdmc+" alt="CV Builder Logo" class="logo-svg">
+        <div>
+            <h1>CV Builder</h1>
+            <p>Конструктор резюме для швидкого створення професійного CV</p>
+        </div>
+    </div>
+
+    <div class="top-buttons">
+
+    <div class="control-buttons">
+        <button id="themeBtn">🌙 Темна тема</button>
+        <button id="demoBtn">Демо дані</button>
+    </div>
+
+    <div class="export-buttons">
+        <button id="pdfBtn">PDF</button>
+        <button id="docxBtn">DOCX</button>
+    </div>
+
+</div>
+</header>
+
+<main class="container">
+
+    <section class="form-panel">
+        <h2>Введіть дані</h2>
+
+        <label for="templateSelect">Шаблон резюме</label>
+        <select id="templateSelect">
+            <option value="classic">Класичний</option>
+            <option value="modern">Сучасний</option>
+            <option value="minimal">Мінімалістичний</option>
+        </select>
+
+        <label>Фото</label>
+
+        <div class="photo-upload">
+            <input type="file" id="photo" accept="image/*">
+            <label for="photo" class="photo-upload-btn">📷 Завантажити фото</label>
+            <span id="photoFileName">Файл не вибрано</span>
+        </div>
+
+        <input type="text" id="name" placeholder="Ім'я та прізвище">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="phone" placeholder="Телефон">
+        <input type="text" id="city" placeholder="Місто">
+
+        <textarea id="about" placeholder="Про себе"></textarea>
+        <textarea id="education" placeholder="Освіта"></textarea>
+        <textarea id="skills" placeholder="Навички"></textarea>
+        <textarea id="projects" placeholder="Проєкти"></textarea>
+
+        <button id="clearBtn" class="clear-btn">Очистити</button>
+    </section>
+
+    <section class="preview-panel" id="cv-preview">
+
+        <div class="cv-header">
+            <img id="previewPhoto" src="" alt="Фото">
+
+            <div class="cv-title">
+                <h1 id="previewName">Ваше ім'я</h1>
+
+                <div class="contact-info">
+                    <p id="previewEmail"></p>
+                    <p id="previewPhone"></p>
+                    <p id="previewCity"></p>
+                </div>
+            </div>
+        </div>
+
+        <section class="cv-section">
+            <h3>Про себе</h3>
+            <p id="previewAbout"></p>
+        </section>
+
+        <section class="cv-section">
+            <h3>Освіта</h3>
+            <p id="previewEducation"></p>
+        </section>
+
+        <section class="cv-section">
+            <h3>Навички</h3>
+            <p id="previewSkills"></p>
+        </section>
+
+        <section class="cv-section">
+            <h3>Проєкти</h3>
+            <p id="previewProjects"></p>
+        </section>
+
+    </section>
+
+</main>
+
+
+</body>
+</html>
